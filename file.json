@@ -1,0 +1,198 @@
+[
+    {
+        "first_name": "Emma",
+        "last_name": "Smith",
+        "email": "emma.smith@email.com",
+        "class": "10A",
+        "subject": "Mathematics"
+    },
+    {
+        "first_name": "Liam",
+        "last_name": "Johnson",
+        "email": "liam.johnson@email.com",
+        "class": "10B",
+        "subject": "Biology"
+    },
+    {
+        "first_name": "Olivia",
+        "last_name": "Williams",
+        "email": "olivia.williams@email.com",
+        "class": "10C",
+        "subject": "English Literature"
+    },
+    {
+        "first_name": "Noah",
+        "last_name": "Jones",
+        "email": "noah.jones@email.com",
+        "class": "11A",
+        "subject": "World History"
+    },
+    {
+        "first_name": "Ava",
+        "last_name": "Brown",
+        "email": "ava.brown@email.com",
+        "class": "11B",
+        "subject": "Geography"
+    },
+    {
+        "first_name": "Isabella",
+        "last_name": "Davis",
+        "email": "isabella.davis@email.com",
+        "class": "12A",
+        "subject": "Visual Artist"
+    },
+    {
+        "first_name": "Mason",
+        "last_name": "Miller",
+        "email": "mason.miller@email.com",
+        "class": "12B",
+        "subject": "Music Theory"
+    },
+    {
+        "first_name": "Sophia",
+        "last_name": "Wilson",
+        "email": "sophia.wilson@email.com",
+        "class": "Physics 808",
+        "subject": "Physics"
+    },
+    {
+        "first_name": "Jackson",
+        "last_name": "Moore",
+        "email": "jackson.moore@email.com",
+        "class": "Chemistry 909",
+        "subject": "Chemistry"
+    },
+    {
+        "first_name": "Mia",
+        "last_name": "Taylor",
+        "email": "mia.taylor@email.com",
+        "class": "Computer Science 1010",
+        "subject": "Computer Science"
+    },
+    {
+        "first_name": "Ethan",
+        "last_name": "Anderson",
+        "email": "ethan.anderson@email.com",
+        "class": "Physical Education 1111",
+        "subject": "Physical Education"
+    },
+    {
+        "first_name": "Charlotte",
+        "last_name": "Thomas",
+        "email": "charlotte.thomas@email.com",
+        "class": "French1212",
+        "subject": "French Language"
+    },
+    {
+        "first_name": "James",
+        "last_name": "Jackson",
+        "email": "james.jackson@email.com",
+        "class": "Spanish1313",
+        "subject": "Spanish Language"
+    },
+    {
+        "first_name": "Amelia",
+        "last_name": "White",
+        "email": "amelia.white@email.com",
+        "class": "Biology1414",
+        "subject": "Biology"
+    },
+    {
+        "first_name": "Benjamin",
+        "last_name": "Harris",
+        "email": "benjamin.harris@email.com",
+        "class": "Maths1515",
+        "subject": "Mathematics"
+    },
+    {
+        "first_name": "Avery",
+        "last_name": "Martin",
+        "email": "avery.martin@email.com",
+        "class": "History1616",
+        "subject": "World History"
+    },
+    {
+        "first_name": "Lucas",
+        "last_name": "Thompson",
+        "email": "lucas.thompson@email.com",
+        "class": "Geography1717",
+        "subject": "Geography"
+    },
+    {
+        "first_name": "Harper",
+        "last_name": "Garcia",
+        "email": "harper.garcia@email.com",
+        "class": "English1818",
+        "subject": "English Literature"
+    },
+    {
+        "first_name": "Sebastian",
+        "last_name": "Martinez",
+        "email": "sebatian.martinez@email.com",
+        "class": "Arts1919",
+        "subject": "Visual Arts"
+    },
+    {
+        "first_name": "Evelyn",
+        "last_name": "Robinson",
+        "email": "evelyn.robinson@email.com",
+        "class": "Music2020",
+        "subject": "Music Theory"
+    },
+    {
+        "first_name": "Daniel",
+        "last_name": "Clark",
+        "email": "daniel.clark@email.com",
+        "class": "Physics2121",
+        "subject": "Physics"
+    },
+    {
+        "first_name": "Ella",
+        "last_name": "Rodriguez",
+        "email": "ella.rodriguez@email.com",
+        "class": "Chemistry2222",
+        "subject": "Chemistry"
+    },
+    {
+        "first_name": "Henry",
+        "last_name": "Lewis",
+        "email": "henry.lewis@email.com",
+        "class": "Computer Science 2323",
+        "subject": "Computer Science"
+    },
+    {
+        "first_name": "Grace",
+        "last_name": "Lee",
+        "email": "grace.lee@email.com",
+        "class": "PhysicalEducation2424",
+        "subject": "Physical Education"
+    },
+    {
+        "first_name": "Samuel",
+        "last_name": "Walker",
+        "email": "samuel.walker@email.com",
+        "class": "French2525",
+        "subject": "French Language"
+    },
+    {
+        "first_name": "Chloe",
+        "last_name": "Hall",
+        "email": "chloe.hall@email.com",
+        "class": "Spanish2626",
+        "subject": "Spanish Language"
+    },
+    {
+        "first_name": "Jackson",
+        "last_name": "Allen",
+        "email": "jackson.allen@email.com",
+        "class": "Biology2727",
+        "subject": "Biology"
+    },
+    {
+        "first_name": "Zoe",
+        "last_name": "Young",
+        "email": "zoe.young@email.com",
+        "class": "Maths2828",
+        "subject": "Mathematics"
+    }
+]
